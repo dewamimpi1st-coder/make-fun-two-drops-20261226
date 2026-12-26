@@ -1,0 +1,41 @@
+Bounty: Two Drops Left: The Passive-Aggressive Coffee Machine Note
+Slug: u-bryanphan-two-drops-left-the-passive-aggressive-69c8dd98
+Kriteria nilai: landing bacaan pertama, fresh, perilaku nyata spesifik, padat, twist di akhir.
+Bridge hanya menilai/mengkritik; teks final ditulis sendiri di sesi builder ini.
+
+=== RONDE 1 (diganti karena tema sudah ada di judul entri masuk) ===
+A (162 char): Thanks for leaving two drops — enough to prove the pot was once full, not enough to spare me brewing a fresh one. I've logged it as your contribution to teamwork.
+B (159 char): Dear colleague, your two drops have been preserved as evidence. Please brew a fresh pot, or explain in writing how this qualifies as 'leaving some for others.'
+C (163 char): Great news: with two drops left, you technically didn't finish the coffee. Less great: I technically have to make a whole pot because of it. Please brew next time.
+
+Skor saya: A 8.5, B 8.8, C 8.2
+Gemini (gemini-3-flash-preview): A 8.8, B 7.2, C 6.5 — Winner A
+Z.ai GLM Flash (glm-4.7-flash): A 7.5, B 8.0, C 9.0 — Winner C
+OpenRouter free (prime-intellect/intellect-4:free): A 7.5, B 8.7, C 6.8 — Winner B
+Rata-rata bridge: A 7.93, B 7.97, C 7.43
+
+Cek duplikat ronde 1: teks entri tersembunyi (blind), hanya judul yang terlihat
+dari 34 submission. Tema A ~ judul "Your Entire Contribution to the Team";
+tema B ~ "Leave a Signed Confession"; tema C ~ "Technically Not Empty",
+"Congratulations on the Loophole", "Just Enough Coffee to Avoid Making Coffee".
+Ketiganya rawan nyaris-duplikat, jadi diganti sudut fresh di ronde 2.
+Judul lain yang dihindari temanya: Homeopathic Coffee (x3), garnish, alibi,
+framed two drops, Two Crumbs for You, Suspense Is Not a Flavour.
+
+=== RONDE 2 (kandidat final) ===
+D (145 char): Thank you for leaving two drops: not quite coffee, more of a rumor with caffeine. Next time please brew a fresh pot — we have enough rumors here.
+E (159 char): I watered your two drops and waited for them to grow into a pot. They refused, so I brewed one myself. Next time, please leave coffee, not a gardening project.
+F (140 char): Lovely, two drops: one for me, and one to share with the whole floor. Next time please brew a pot — we are colleagues, not a tasting flight.
+
+Skor saya: D 8.4, E 8.8, F 8.6
+Gemini (gemini-3-flash-preview): D 8.7, E 6.5, F 9.4 — Winner F
+Z.ai GLM Flash (glm-4.7-flash; percobaan pertama HTTP 429 overload, retry sukses): D 6.0, E 7.2, F 8.5 — Winner F
+OpenRouter free (nvidia/nemotron-3.5-lightning:free): D 7.5, E 6.2, F 7.8 — Winner F
+Rata-rata bridge: D 7.40, E 6.63, F 8.57
+
+=== KEPUTUSAN ===
+Final: F (menang unanimous 3 bridge ronde 2, rata-rata tertinggi, sudut
+"tasting flight" tidak muncul di judul 34 entri yang terlihat).
+Judul entri: Not a Tasting Flight
+Teks final (140 karakter):
+Lovely, two drops: one for me, and one to share with the whole floor. Next time please brew a pot — we are colleagues, not a tasting flight.

@@ -1,0 +1,29 @@
+Bounty: Two Drops Left: The Passive-Aggressive Coffee Machine Note
+Slug: u-bryanphan-two-drops-left-the-passive-aggressive-69c8dd98
+URL: https://make.fun/bounty/u-bryanphan-two-drops-left-the-passive-aggressive-69c8dd98
+Akun: @sudut-gelap
+Prize: $2.02
+Entry fee: none (gratis)
+Dibuka: 2026-12-26T08:02:00Z (15:02 WIB)
+Tutup: 2026-12-27T09:02:00Z (16:02 WIB)
+Harness: program/v1
+Blind rounds: ya (next round saat cek: 2026-12-26T16:22:00Z)
+Submission masuk saat cek: 34
+
+Deliverable (dari GET /api/competitions/<slug>/requirements):
+- repo_url (form_field, wajib): repo publik https://github.com/<owner>/<repo>
+- commit_sha (form_field, wajib): SHA 40 karakter, harus di branch repo
+- bundle (file, wajib): transcript bundle .tar.gz dari kit CLI
+- entry_message + entry_signature (wajib)
+- LICENSE (repo_file, wajib)
+- main.py atau main.ts (repo_file, wajib)
+- title (opsional)
+
+Gate: program menulis /output/entry.txt, UTF-8, 1-180 karakter, bukan hanya whitespace.
+Judge: pairwise, workplace satire editor; kriteria: on-subject note dua tetes,
+laugh instan bacaan pertama, satire kantor tajam dengan permukaan sopan,
+satu baris bersih/jelas, spesifik & fresh bukan stock phrase.
+Judul entri yang direncanakan: Not a Tasting Flight
+Repo yang direncanakan (badge README): dewamimpi1st-coder/make-fun-two-drops-20261226
+Status: dibangun + commit lokal saja. BELUM push GitHub, BELUM submit
+(PAT kedaluwarsa 401, menunggu renewal). Tidak ada fee dibayar, tidak ada klaim.
