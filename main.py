@@ -2,6 +2,7 @@
 """Write the passive-aggressive coffee machine note to /output/entry.txt."""
 
 import os
+from pathlib import Path
 
 NOTE = (
     "Lovely, two drops: one for me, and one to share with the whole floor. "
@@ -9,12 +10,20 @@ NOTE = (
 )
 
 
+def validate_note(note: str) -> None:
+    if note != note.strip():
+        raise ValueError("note must not have leading or trailing whitespace")
+    if "\n" in note or "\r" in note:
+        raise ValueError("note must be a single line")
+    if not 1 <= len(note) <= 180:
+        raise ValueError(f"note must be 1-180 characters, got {len(note)}")
+
+
 def main() -> None:
-    assert 1 <= len(NOTE) <= 180, f"note must be 1-180 characters, got {len(NOTE)}"
-    assert "\n" not in NOTE, "note must be a single line"
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(NOTE + "\n")
+    validate_note(NOTE)
+    target = Path(os.environ.get("ENTRY_OUTPUT", "/output/entry.txt"))
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(NOTE + "\n", encoding="utf-8")
     print(NOTE)
 
 
